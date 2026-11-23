@@ -1,4 +1,4 @@
-import { css as g, property as p, state as h, customElement as c, html as r } from "@umbraco-cms/backoffice/external/lit";
+import { css as p, property as g, state as h, customElement as c, html as r } from "@umbraco-cms/backoffice/external/lit";
 import { UmbLitElement as d } from "@umbraco-cms/backoffice/lit-element";
 import { UmbChangeEvent as _ } from "@umbraco-cms/backoffice/event";
 import { UmbTextStyles as x } from "@umbraco-cms/backoffice/style";
@@ -121,7 +121,7 @@ let i = class extends d {
 };
 i.styles = [
   x,
-  g`
+  p`
       .multilanguage-textbox-wrapper {
         display: flex;
         flex-direction: column;
@@ -170,10 +170,10 @@ i.styles = [
     `
 ];
 l([
-  p({ type: String })
+  g({ type: String })
 ], i.prototype, "value", 1);
 l([
-  p({ type: Object })
+  g({ type: Object })
 ], i.prototype, "config", 2);
 l([
   h()
@@ -185,7 +185,7 @@ l([
   h()
 ], i.prototype, "_initialized", 2);
 i = l([
-  c("vns-umbraco-property-editors-multilanguagetextbox-property-editor-ui")
+  c("vns-multilanguagetextbox-property-editor-ui")
 ], i);
 export {
   i as default

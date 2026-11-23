@@ -15,7 +15,7 @@ interface CultureInfo {
   isMandatory: boolean;
 }
 
-@customElement('vns-umbraco-property-editors-multilanguagetextbox-property-editor-ui')
+@customElement('vns-multilanguagetextbox-property-editor-ui')
 export default class MultiLanguageTextboxPropertyEditorUIElement extends UmbLitElement implements UmbPropertyEditorUiElement {
   private _value: string = '';
   private _pendingValue: string | null = null;
@@ -287,6 +287,6 @@ export default class MultiLanguageTextboxPropertyEditorUIElement extends UmbLitE
 
 declare global {
   interface HTMLElementTagNameMap {
-    'vns-umbraco-property-editors-multilanguagetextbox-property-editor-ui': MultiLanguageTextboxPropertyEditorUIElement;
+    'vns-multilanguagetextbox-property-editor-ui': MultiLanguageTextboxPropertyEditorUIElement;
   }
 }

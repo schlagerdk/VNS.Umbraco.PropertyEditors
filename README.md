@@ -55,6 +55,7 @@ nuget/                                        The NuGet package VNS.MultiLanguag
     ├── umbraco-package.json                  Umbraco package manifest (kept in git, not built)
     └── vns-multilanguagetextbox.js           Build output from src/
 scripts/sync-version.mjs
+CHANGELOG.md
 ```
 
 ## The Editor
@@ -93,13 +94,15 @@ It is written to:
 npm run version:set 18.3.2.1
 ```
 
-2. Build and pack:
+2. Move the CHANGELOG.md entries from "not released yet" to the version, with the date.
+
+3. Build and pack:
 
 ```bash
 npm run release:check
 ```
 
-3. Commit, tag and push:
+4. Commit, tag and push:
 
 ```bash
 git add .
@@ -108,7 +111,7 @@ npm run release:tag          # tags v18.3.2.1; refuses if anything is uncommitte
 git push origin master v18.3.2.1
 ```
 
-4. Create a GitHub release from the tag, and push the package to nuget.org:
+5. Create a GitHub release from the tag, and push the package to nuget.org:
 
 ```bash
 dotnet nuget push nuget/artifacts/VNS.MultiLanguageTextbox.18.3.2.1.nupkg --source https://api.nuget.org/v3/index.json --api-key <key>
