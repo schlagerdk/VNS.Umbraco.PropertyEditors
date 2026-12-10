@@ -3,7 +3,9 @@
 All notable changes to the NuGet package `VNS.MultiLanguageTextbox`. Versions follow Umbraco's: `18.3.2` is for
 Umbraco 18.3.2 and newer 18.x, and a fourth number is a fix of the package for the same Umbraco.
 
-## 18.3.2.1 (not released yet)
+## 18.4.0 (2026-12-10)
+
+- For Umbraco 18.4.0 and newer 18.x: `[18.4.0, 19.0.0)`.
 
 - The editor's custom element is now named `vns-multilanguagetextbox-property-editor-ui`, as the package manifest's
   `elementName` says. It was `vns-umbraco-property-editors-multilanguagetextbox-property-editor-ui`. The aliases are

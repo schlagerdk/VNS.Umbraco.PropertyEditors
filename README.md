@@ -2,7 +2,7 @@
 
 Custom property editors for the Umbraco 18 backoffice. Today it holds one editor, **VNS.MultiLanguageTextbox**, shipped as the NuGet package `VNS.MultiLanguageTextbox`.
 
-> Compatibility: Umbraco 18.3.2 and newer 18.x, .NET 10
+> Compatibility: Umbraco 18.4.0 and newer 18.x, .NET 10
 
 ## Installation
 
@@ -70,7 +70,7 @@ CHANGELOG.md
 
 ## Versioning Strategy
 
-The versions follow Umbraco's, as in VNS.Harbor: `18.3.2` is for Umbraco 18.3.2 and newer. A fourth number (`18.3.2.1`) is a fix of the package for the same Umbraco. The NuGet package allows Umbraco `[18.3.2, 19.0.0)`. Umbraco 17 is no longer supported.
+The versions follow Umbraco's, as in VNS.Harbor: `18.3.2` is for Umbraco 18.3.2 and newer. A fourth number (`18.3.2.1`) is a fix of the package for the same Umbraco. The NuGet package allows Umbraco `[18.4.0, 19.0.0)`. Umbraco 17 is no longer supported.
 
 There is one version: the one in `package.json`. The NuGet package, the Umbraco package manifest (shown under Packages in the backoffice) and the git tag always have the same one.
 
