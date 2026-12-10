@@ -32,3 +32,6 @@ temp/
 nuget/bin/
 nuget/obj/
 nuget/artifacts/
+
+# Local tools, not part of the repository
+.local/
